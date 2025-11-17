@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.db
+*.sqlite
+*.sqlite3
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+backend/janata_wifi.db
+backend/db/
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Docker - All Docker files are included in the repo
+# Dockerfile, docker-compose.yml, .dockerignore, nginx.conf are all tracked
+
+# Misc
+*.exe
+rustup-init.exe
+*.pyd
+*.pyc
+
+# Data files (optional - uncomment if you don't want to commit CSV data)
+# data/
+# backend/data/
+

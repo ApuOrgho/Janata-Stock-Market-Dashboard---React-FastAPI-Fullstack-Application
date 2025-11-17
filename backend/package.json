@@ -1,0 +1,24 @@
+{
+  "name": "Janata Wifi Backend",
+  "version": "1.0.0",
+  "main": "main.py",
+  "scripts": {
+    "start": "uvicorn main:app --host 0.0.0.0 --port 8000",
+    "dev": "uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+    "seed": "python seed_data.py ../data/stock_data.csv",
+    "lint": "flake8 .",
+    "format": "black ."
+  },
+  "dependencies": {
+    "fastapi": "^0.104.1",
+    "sqlalchemy": "^2.0.23",
+    "pydantic": "^2.5.0",
+    "python-multipart": "^0.0.6",
+    "uvicorn": "^0.24.0",
+    "python-dotenv": "^1.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "python": ">=3.11"
+  }
+}
